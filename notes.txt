@@ -31,3 +31,17 @@ GitHub is a web-based platform for version control using Git. It provides collab
 - Use pull requests to review code
 - Resolve conflicts when multiple people edit the same file
 - Keep commit messages clear and descriptive
+
+### Beginner Checklist
+- [ ] Initialize a Git repository
+- [ ] Create a README file
+- [ ] Make your first commit
+- [ ] Create a branch
+- [ ] Merge a branch
+- [ ] Create a pull request
+- [ ] Resolve a merge conflict
+- [ ] Push changes to GitHub
+
+## Collaboration
+Branches help teams work independently.
+Pull requests help review code.
