@@ -21,3 +21,18 @@
 ## Quick Reference
 - [Git Cheat Sheet](https://education.github.com/git-cheat-sheet-education.pdf) - GitHub's official cheat sheet
 - [Git Commands Reference](https://git-scm.com/docs) - Complete Git command reference
+
+# Learning Resources
+
+## Useful Links
+
+- Git Documentation
+- GitHub Guides
+- Version Control Tutorials
+
+## Beginner Checklist
+
+- [x] Create repository
+- [x] Clone project
+- [x] Commit changes
+- [x] Push to GitHub
